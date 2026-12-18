@@ -195,7 +195,7 @@ export async function validateSeo(output) {
     .map((file) => file.replaceAll('\\', '/'));
   assert.deepEqual(readingFiles.filter((file) => file.endsWith('.txt')).sort(), routes.map((route) => readingFile(route).slice(5)).sort(), 'Exact reading membership');
   assert.equal(await readFile(join(output, 'llms.txt'), 'utf8'), discoveryText(projection));
-  for (const [asset, expected] of Object.entries({ 'favicon.png': [256, 256], 'apple-touch-icon.png': [180, 180], 'shoal-logo.webp': [1200, 403], 'og-shoal.webp': [1200, 630] })) {
+  for (const [asset, expected] of Object.entries({ 'favicon.png': [192, 192], 'apple-touch-icon.png': [180, 180], 'shoal-logo.webp': [1200, 403], 'og-shoal.webp': [1200, 630] })) {
     assert.deepEqual(dimensions(await readFile(join(output, asset)), asset), expected, `Published brand representation: ${asset}`);
   }
   assert.equal(await readFile(join(output, 'robots.txt'), 'utf8'), `User-agent: *\nAllow: /shoal-app/\nSitemap: ${site}sitemap-index.xml\n`);
