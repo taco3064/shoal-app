@@ -16,7 +16,7 @@ Authority: Shoal Knowledge Base v0.74, shaped #79, and the existing validated Ne
 
 ## Brand and hostname limits
 
-Existing approved assets remain unchanged: logo WebP 1200×403, social WebP 1200×630, PNG favicon 256×256, Apple touch PNG 180×180. The gate checks signatures and actual dimensions, not filenames alone.
+Existing approved assets remain unchanged: logo WebP 1200×403, social WebP 1200×630, PNG favicon 192×192 (Google requires a square favicon whose side is a multiple of 48 px), Apple touch PNG 180×180. The gate checks signatures and actual dimensions, not filenames alone.
 
 Google treats favicons per hostname and does not support independent site names for subdirectories. `https://taco3064.github.io/shoal-app/` shares `taco3064.github.io`; this repository's favicon, `WebSite` data and brand metadata do not guarantee an independent Google favicon/site name or search appearance. This issue does not change the domain.
 
